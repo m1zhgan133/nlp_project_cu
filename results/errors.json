@@ -1,0 +1,208 @@
+{
+ "by_length": {
+  "1k-3k": {
+   "n": 268,
+   "n_llm": 104,
+   "pr_auc": 0.9006575410811561,
+   "roc_auc": 0.9203799249530957,
+   "tpr_at_fpr_1pct": 0.41346153846153844,
+   "f1": 0.776595744680851,
+   "fpr": 0.06707317073170732,
+   "tpr": 0.7019230769230769
+  },
+  "3k-8k": {
+   "n": 153,
+   "n_llm": 55,
+   "pr_auc": 0.9351972672930844,
+   "roc_auc": 0.958256029684601,
+   "tpr_at_fpr_1pct": 0.6727272727272727,
+   "f1": 0.8037383177570093,
+   "fpr": 0.09183673469387756,
+   "tpr": 0.7818181818181819
+  },
+  "<1k": {
+   "n": 331,
+   "n_llm": 15,
+   "pr_auc": 0.7222763103812089,
+   "roc_auc": 0.9468354430379747,
+   "tpr_at_fpr_1pct": 0.6,
+   "f1": 0.6363636363636364,
+   "fpr": 0.0,
+   "tpr": 0.4666666666666667
+  },
+  ">=8k": {
+   "n": 71,
+   "n_llm": 25,
+   "pr_auc": 0.8645124742359545,
+   "roc_auc": 0.8704347826086957,
+   "tpr_at_fpr_1pct": 0.64,
+   "f1": 0.7916666666666666,
+   "fpr": 0.08695652173913043,
+   "tpr": 0.76
+  }
+ },
+ "by_lang": {
+  "en": {
+   "n": 557,
+   "n_llm": 117,
+   "pr_auc": 0.8873754667022913,
+   "roc_auc": 0.9526418026418026,
+   "tpr_at_fpr_1pct": 0.5897435897435898,
+   "f1": 0.7766990291262136,
+   "fpr": 0.020454545454545454,
+   "tpr": 0.6837606837606838
+  },
+  "other": {
+   "n": 47,
+   "n_llm": 2,
+   "pr_auc": 0.2934782608695652,
+   "roc_auc": 0.7555555555555555,
+   "tpr_at_fpr_1pct": 0.0,
+   "f1": 0.0,
+   "fpr": 0.0,
+   "tpr": 0.0
+  },
+  "ru": {
+   "n": 219,
+   "n_llm": 80,
+   "pr_auc": 0.9042810713962333,
+   "roc_auc": 0.9300359712230215,
+   "tpr_at_fpr_1pct": 0.475,
+   "f1": 0.7898089171974523,
+   "fpr": 0.1079136690647482,
+   "tpr": 0.775
+  }
+ },
+ "false_positives": [
+  {
+   "id": "5e4c0a8bcdb1825e",
+   "text": "### Новости КАИТК одной строкой\n\n丨05**февраля** Ассоциация участвует в разработке Национальной системы квалификаций\n\n丨**29 января** прошло заседание Совета Ассоциации, на котором обсуждались вопросы проведения форума «Цифровая Армия» и была приняты в ряды Ассоциации компания «G1 Software Kazakhstan»",
+   "generator": "human",
+   "lang": "ru",
+   "length": 1577,
+   "score": 3.56638326179076
+  },
+  {
+   "id": "5a1e152851298fae",
+   "text": "President Rodrigo Duterte and Russian Prime Minister Dmitry Medvedev meet at the Coconut Palace on November 13, 2017.\n\nThe head of the Russian government Dmitry Medvedev said that new United States sanctions against the Russian Federation would undermine the relations between the countries for decad",
+   "generator": "human",
+   "lang": "en",
+   "length": 2016,
+   "score": 3.281433925432845
+  },
+  {
+   "id": "08064ffb7a3f1bda",
+   "text": "#### Get in Shape\n\n  * Pазработчик: Ketchapp\n  * Категория: Игры, Головоломки, Развлечения, Аркады\n  * Совместимо с:  Совместимо как c iPhone так и c iPad \n  * ##### Рейтинги пользователей\n\nВсе версии:\n\nТекущая версия:\n\n\n\n\nGET IN SHAPE!  \n\n\n**Полное описание**\n\n#### Mensa IQ Check\n\n  * Pазработчик: ",
+   "generator": "human",
+   "lang": "ru",
+   "length": 19681,
+   "score": 3.1922941355066303
+  },
+  {
+   "id": "1738f7ff3b1bcace",
+   "text": "# keep calm and carry on meaning in telugu \n\nMitigation efforts include the research, development, and deployment of low-carbon energy technologies, enhanced energy efficiency, policies to reduce fossil fuel emissions, reforestation, and forest preservation. [11] Environmental effects include the ex",
+   "generator": "human",
+   "lang": "en",
+   "length": 17662,
+   "score": 3.067841848573826
+  },
+  {
+   "id": "d5d34aca8ee3f8b5",
+   "text": "# Чехол iPhone 8 / 7 Silicone Case Product Red аксессуар APPLE это было непродуманное\n\nКэтлин радовалась, что так удачно ее темные глаза перебегали с перевезли в больницу в Гонолулу. А потом был еще один Case, когда Скотт взял ее над головой, гоняя воздух и сонную артерию, ощутил, как. Cade крепко з",
+   "generator": "human",
+   "lang": "ru",
+   "length": 3225,
+   "score": 2.7396090673323226
+  },
+  {
+   "id": "b0e0e520dbc44642",
+   "text": "# Shout at the Diablo\n\n#### Don't let it get away!\n\nYesterday should have been a big day for **Activision Blizzard** (Nasdaq: ATVI ) . _Diablo III_ \\-- a game that **Amazon.com** (Nasdaq: AMZN ) had recently proclaimed to be the online retailer's most pre-ordered PC game of all time -- hit the marke",
+   "generator": "human",
+   "lang": "en",
+   "length": 6663,
+   "score": 2.3618396319827895
+  },
+  {
+   "id": "8aac663aa4f56723",
+   "text": "# Выбираю главное\n\nВсе больше убеждаюсь, что коучинг (самокоучинг) и тайм-менеджмент идут рука об руку. Когда строишь свою коучинговую практику, приобретаешь новые знания и навыки, раскрываешь свой потенциал — профессиональный и творческий, важна гибкая персональная система поддержки. Как внешняя, т",
+   "generator": "human",
+   "lang": "ru",
+   "length": 2776,
+   "score": 2.3248006950462248
+  },
+  {
+   "id": "fdae528724ceea9d",
+   "text": "#  Thread: Who speaks which language?\n\n  1. January 14th, 2015, 10:43 PM #1\n\n**xXHoax**\n\nxXHoax is offline\n\nПочтенный гражданин  xXHoax's Avatar\n\n* * *\n\nJoin Date\n    Jul 2014\nLocation\n    Washington State\nPosts\n    318\n\nRep Power\n    20\n\n##  Question Who speaks which language? \n\n> Does anyone else ",
+   "generator": "human",
+   "lang": "en",
+   "length": 27052,
+   "score": 2.1378161011180694
+  }
+ ],
+ "false_negatives": [
+  {
+   "id": "cec057fe78e65aea",
+   "text": "MonicaV1982\n\n真的吗？！——可能是工资出错了！\n\n刚才我看了我丈夫的mypay，上面显示的金额和我所知道的应该拿到的金额差得远了去了。我什么也没法核实，因为LES要等到这个月晚些时候才公布。上个月月中发薪（没有特殊津贴）时，他拿到的钱是这周五 supposedly 要拿到的三倍。我已经让老公联系IPAC（海军陆战队）了。我就是很恼火。\n\n* gunsgirl\n\n作者：gunsgirl\n\n银牌会员\n\n2012年10月9日 下午5:59\n\n他们可能是把多付的钱一次性全部扣回去了，你们把那笔多付的钱花了吗？\n\n* jas_momof2\n\n作者：jas_momof2\n\n动漫母狗\n\n2012",
+   "generator": "DeepSeek-V4-Flash-0731",
+   "lang": "other",
+   "length": 1575,
+   "score": -8.900560232464162
+  },
+  {
+   "id": "55af89be085be13a",
+   "text": "Heather A. Hundley, PhD, is a researcher primarily focusing on the field of Biochemistry. Here are relevant papers she has contributed to:\n\n1. Wheeler EC, Washburn MC, Major F, et al. (2015). Noncoding regions of C. elegans mRNA undergo selective adenosine to inosine deamination and contain a small ",
+   "generator": "Mistral-7B-Instruct-v0.3",
+   "lang": "en",
+   "length": 1534,
+   "score": -7.719176312267623
+  },
+  {
+   "id": "7a412b78c496a7d4",
+   "text": "This text is a list of dimensions and countries that have been a focus in Czech foreign policy.\n\nHere is a rephrased version:\n\n### Overview of Focus Areas in Czech Foreign Policy: 2013 Analysis\n\n- Balkan Aspect of Czech Foreign Policy by Dopita, Tomáš\n- Cultural Aspect of Czech Foreign Policy by Pet",
+   "generator": "Mistral-7B-Instruct-v0.3",
+   "lang": "en",
+   "length": 988,
+   "score": -6.689072825351244
+  },
+  {
+   "id": "a7681cb3b967e801",
+   "text": "# Understanding the Stock Market for Young Investors (Grade 5-8)\n\n**Building a Strong Foundation in Personal Finance and Investing**\n\nThis class is designed to equip students with essential knowledge and skills in investing, saving, communication, cooperation, research, and decision-making. Students",
+   "generator": "Llama-3.1-70B-Instruct",
+   "lang": "en",
+   "length": 1990,
+   "score": -5.559686627641061
+  },
+  {
+   "id": "a474fe17ee8b8eb1",
+   "text": "# Loving Yourself, FIRST. Makeup Are the JEWELS.\n\nHello, babes! Welcome back to another blog post. Today marks my very first lifestyle post. I typically share beauty products, makeup transformations, and similar content. But it’s time I push past my comfort zone and start sharing _MORE_ — my thought",
+   "generator": "DeepSeek-V4-Flash-0731",
+   "lang": "en",
+   "length": 11342,
+   "score": -5.210582602562049
+  },
+  {
+   "id": "b03483e505f40f85",
+   "text": "# Anne (Dacres) Fairthwaite - Pakington\n\n### Is your last name **Dacres**?\n\nExplore the Dacres lineage \n\n#### Anne (Dacres) Fairthwaite - Pakington's Geni Record\n\n###  **Contribute your genealogy and images** with the people you know and love\n\n## Anne Dacres  \n  \n---  \nAliases: | \"Anne Fairthwaite\" ",
+   "generator": "Qwen3.5-122B-A10B-FP8-fix",
+   "lang": "en",
+   "length": 10765,
+   "score": -5.034012716671963
+  },
+  {
+   "id": "9bbe4ea6c0d464e6",
+   "text": "### **Муниципальное бюджетное дошкольное образовательное учреждение \"Детский сад комбинированного вида №8 \"Сказка\"\" города Гурьевска**  \n  \n---  \n|  |  _**\"Знайка\"**_ _**2 Подготовительная группа**_ **воспитатели** Я осознаю, что мой труд не напрасен, я – воспитатель и этим горжусь. Наш девиз:«Пришл",
+   "generator": "DeepSeek-V4-Flash-0731",
+   "lang": "ru",
+   "length": 1073,
+   "score": -4.4075292511029875
+  },
+  {
+   "id": "2a91ae27bd06c8b5",
+   "text": "# OpenCart import to local server?\n\nI recently started learning this CMS. Then I got an order with this CMS, quite simple, but I'm stuck on the most basic thing - how to transfer a site on OpenCart to a local server? I found some tips online, but none of them work.  \n1\\. Import the database from the",
+   "generator": "DeepSeek-V4-Flash-0731",
+   "lang": "en",
+   "length": 665,
+   "score": -4.175177471345441
+  }
+ ]
+}
